@@ -17,6 +17,5 @@ public class Main {
         Scanner sc = new Scanner(System.in);
         System.out.println(factorial(sc.nextInt()));
         sc.close();
-
     }
 }
